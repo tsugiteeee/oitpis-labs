@@ -1,0 +1,11 @@
+﻿~$*
+*.tmp
+.~lock*
+Thumbs.db
+.DS_Store
+
+# Исходные материалы и примеры чужих отчётов (не публикуем)
+ЛР.pdf
+ЛР 1 - gitlab*.docx
+ОИТПиС*.docx
+templates/
