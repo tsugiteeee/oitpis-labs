@@ -321,7 +321,7 @@ labgit/
 ### Завершено 17.12.2026
 - **Яндекс Таблицы** для ЛР3 и ЛР4: вход в Google-аккаунт в браузере оказался недоступен («Не удалось войти в аккаунт»), поэтому использованы Яндекс Таблицы. Книги `lr3.xlsx` и `lr4.xlsx` загружены в Яндекс Диск и открыты в Яндекс Таблицах; сохранены таблицы, формулы, условное форматирование, диаграммы и результаты выявления претендентов на красный диплом.
   Скриншоты: `03_lab3_excel/screenshots/yandex_lr3_table.jpg`, `yandex_lr3_chart.jpg`; `04_lab4_excel/screenshots/yandex_lr4_table.jpg`, `yandex_lr4_right.jpg`, `yandex_lr4_chart.jpg`.
-- **GitHub Collaborators**: через sudo-подтверждение в браузере приглашены `onemoreeee` и `Deadecember` (статус Pending Invite); скриншот `01_lab1_gitlab/screenshots/collaborators.jpg` добавлен в отчёт ЛР1.
+- **GitHub Collaborators**: через sudo-подтверждение в браузере приглашены `onemoreeee` и `Deadecember`; оба приняли приглашение (статус Collaborator), скриншот `01_lab1_gitlab/screenshots/collaborators.jpg` обновлён в отчёте ЛР1.
 - Все 4 отчёта пересобраны (`build_reports.py`), оглавление обновлено Word (`update_reports.ps1`), финальные файлы готовы к сдаче:
   `01_lab1_gitlab/report.docx` (6 рисунков), `02_lab2_search/report.docx` (10 рисунков),
   `03_lab3_excel/report.docx` (4 рисунка), `04_lab4_excel/report.docx` (6 рисунков).
